@@ -47,7 +47,7 @@ We invite submissions of high-quality, original research results and works-in-pr
 
 ### Paper submission
 
-Authors are invited to submit unpublished, original work. Accepted papers will appear in the ISC workshop proceedings in the Springer Lecture Notes in Computer Science (LNCS) series and submitted versions available online for the workshop. Submissions of original work between 6 and 12 pages (the page count does not include references, an additional two pages to address reviewer comments) are welcomed on work-in-progress, position papers, or mature work. All papers should be submitted via Linkings [here](TBC)
+Authors are invited to submit unpublished, original work. Accepted papers will appear in the ISC workshop proceedings in the Springer Lecture Notes in Computer Science (LNCS) series and submitted versions available online for the workshop. Submissions of original work between 6 and 12 pages (the page count does not include references, an additional two pages to address reviewer comments) are welcomed on work-in-progress, position papers, or mature work. All papers should be submitted via Linkings [here](https://ssl.linklings.net/conferences/isc_hpc/?args=tzbJGpaJDNNpxJMMJRtNc9RcJaxfc_QDNRtxaTtUbprcnt3DsfGbprcnt3DsfNM_TtUbb0XfQbGCztYrt9M9aTJUHtGyfHfbQIf0zU30Jprcnt3DbATAprcnt3DxGzb0zU3THQP0Aprcnt3DxfGzU3ACIIfb0HQP0Aprcnt3DxfTrJUHtGzU3ACI0IQ3TrAprcnt3DxGzU3ACI0IQ3TEGhcpR_Tz0Cx0zfsG9_MNpTzYprcnt3D40QHHGdbUfTzYprcnt3D40bprcnt3DQxGdbUfTzYprcnt3D40Iprcnt3Dxprcnt3DGdbUfTzU30IXrfGzIXrfNaR)
 
 All papers should be formatted Springer single column LNCS style, with formatting information and templates [here](https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines)
 
